@@ -1,6 +1,6 @@
-# JavaFX Calculator
+# Swing Calculator
 
-A simple calculator built with JavaFX, featuring a Pokédex-inspired color scheme and a calculation history panel.
+A simple calculator built with Java Swing, featuring a Pokédex-inspired color scheme and a calculation history panel.
 
 ## Preview
 
@@ -8,7 +8,7 @@ https://github.com/user-attachments/assets/c3df8470-55aa-4f42-b7f8-d5907d33441e
 
 ## Manual
 
-1. Run the app using the **MainApp (JavaFX)** run configuration in IntelliJ IDEA.
+1. Run the app using the **MainApp** run configuration in IntelliJ IDEA.
 2. Type numbers using the **0–9** buttons.
 3. Press **+**, **-**, **\*** or **/** to choose an operator.
 4. Press **=** to calculate the result. Completed calculations appear in the **History** panel on the right.
@@ -22,10 +22,9 @@ On startup, the display shows `0`. Division by zero shows `Error` and is not add
 calculator/
 ├── src/
 │   └── calculator/
-│       ├── CalcApp.java            # Application entry point and scene setup
+│       ├── CalcApp.java            # Application entry point and window setup
 │       ├── CalculatorModel.java    # Calculator logic and calculation history
-│       ├── CalculatorView.java     # UI layout, display, keypad and history panel
-│       └── style.css               # Pokédex-inspired JavaFX styles
+│       └── CalculatorView.java     # UI layout, display, keypad and history panel
 ├── calculator.iml                  # IntelliJ module configuration
 └── README.md
 ```
@@ -33,4 +32,3 @@ calculator/
 ## Requirements
 
 - Java 27
-- JavaFX 27.0.1.1 (configured via the JavaFX library in IntelliJ IDEA)

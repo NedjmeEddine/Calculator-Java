@@ -1,40 +1,40 @@
 package calculator;
 
-import javafx.application.Application;
-import javafx.scene.Scene;
-import javafx.stage.Stage;
-import java.util.Objects;
+import javax.swing.JFrame;
+import javax.swing.SwingUtilities;
+import javax.swing.UIManager;
 
-public class CalcApp extends Application {
+public class CalcApp {
+    public static void main(String[] args) {
+        SwingUtilities.invokeLater(CalcApp::show);
+    }
 
-  @Override
-  public void start(Stage stage) {
-    CalculatorModel model = new CalculatorModel();
+    private static void show() {
+        try {
+            // Flat custom button colors need a consistent cross-platform look and feel.
+            UIManager.setLookAndFeel(UIManager.getCrossPlatformLookAndFeelClassName());
+        } catch (Exception ignored) {
+            // Fall back to the current look and feel.
+        }
 
-    // Create view and pass the button-click handler
-    CalculatorView[] viewHolder = new CalculatorView[1];
-    viewHolder[0] = new CalculatorView(label -> {
-      String updatedText = model.pressButton(label);
-      viewHolder[0].setDisplayText(updatedText);
-      if (model.getLastCalculation() != null) {
-        viewHolder[0].addLogEntry(model.getLastCalculation());
-      }
-    });
+        CalculatorModel model = new CalculatorModel();
 
-    Scene scene = new Scene(viewHolder[0], 540, 520);
-    String css = Objects.requireNonNull(
-            CalcApp.class.getResource("style.css"),
-            "style.css not found in calculator package"
-    ).toExternalForm();
-    scene.getStylesheets().add(css);
+        // Create view and pass the button-click handler
+        CalculatorView[] viewHolder = new CalculatorView[1];
+        viewHolder[0] = new CalculatorView(label -> {
+            String updatedText = model.pressButton(label);
+            viewHolder[0].setDisplayText(updatedText);
+            if (model.getLastCalculation() != null) {
+                viewHolder[0].addLogEntry(model.getLastCalculation());
+            }
+        });
 
-    stage.setTitle("JavaFX Calculator");
-    stage.setScene(scene);
-    stage.setResizable(false);
-    stage.show();
-  }
-
-  public static void main(String[] args) {
-    launch(args);
-  }
+        JFrame frame = new JFrame("Swing Calculator");
+        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        frame.setContentPane(viewHolder[0]);
+        frame.setSize(540, 520);
+        frame.setResizable(false);
+        frame.setLocationRelativeTo(null);
+        frame.setVisible(true);
+    }
 }
