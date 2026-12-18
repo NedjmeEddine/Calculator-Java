@@ -4,7 +4,7 @@ A simple calculator built with JavaFX, featuring a Pokédex-inspired color schem
 
 ## Preview
 
-https://github.com/user-attachments/assets/96f00860-ed89-4a4f-bcd6-c458b00b0240
+https://github.com/user-attachments/assets/c3df8470-55aa-4f42-b7f8-d5907d33441e
 
 ## Manual
 
