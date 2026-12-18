@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="JavaFX 27.0.1.1">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.local/share/javafx-sdk-27.0.1.1/lib/javafx.base.jar!/" />
+      <root url="jar://$USER_HOME$/.local/share/javafx-sdk-27.0.1.1/lib/javafx.graphics.jar!/" />
+      <root url="jar://$USER_HOME$/.local/share/javafx-sdk-27.0.1.1/lib/javafx.controls.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

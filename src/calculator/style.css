@@ -1,0 +1,113 @@
+/* Pokedex-inspired window background */
+.calc-root {
+    -fx-background-color: #1b1f3b;
+    -fx-font-family: "System";
+}
+
+/* Calculator screen */
+.display {
+    -fx-background-color: #fffbe6;
+    -fx-text-fill: #1b1f3b;
+    -fx-font-size: 42px;
+    -fx-font-weight: bold;
+    -fx-padding: 18px 20px;
+    -fx-background-radius: 16px;
+    -fx-border-color: #e3350d;
+    -fx-border-width: 3px;
+    -fx-border-radius: 16px;
+}
+
+/* Shared button styling */
+.calc-btn {
+    -fx-background-insets: 0;
+    -fx-background-radius: 14px;
+    -fx-border-radius: 14px;
+    -fx-border-width: 2px;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1b1f3b;
+    -fx-cursor: hand;
+}
+
+/* Digit buttons (0-9) — Pikachu yellow */
+.calc-btn.digit {
+    -fx-background-color: #ffcb05;
+    -fx-border-color: #c79a00;
+    -fx-text-fill: #1b1f3b;
+}
+.calc-btn.digit:hover {
+    -fx-background-color: #ffd633;
+}
+.calc-btn.digit:pressed {
+    -fx-background-color: #d9a900;
+}
+
+/* Operators (+, -, *, /) — Pokedex red */
+.calc-btn.operator {
+    -fx-background-color: #e3350d;
+    -fx-border-color: #9e1c05;
+    -fx-text-fill: #ffffff;
+}
+.calc-btn.operator:hover {
+    -fx-background-color: #ff4d2e;
+}
+.calc-btn.operator:pressed {
+    -fx-background-color: #b3260a;
+}
+
+/* Equals (=) — Pokemon blue */
+.calc-btn.equals {
+    -fx-background-color: #2a75bb;
+    -fx-border-color: #164a78;
+    -fx-text-fill: #ffffff;
+}
+.calc-btn.equals:hover {
+    -fx-background-color: #3f8fdb;
+}
+.calc-btn.equals:pressed {
+    -fx-background-color: #1d5890;
+}
+
+/* Clear (C) — slate */
+.calc-btn.clear {
+    -fx-background-color: #4a4e69;
+    -fx-border-color: #2e3047;
+    -fx-text-fill: #ffffff;
+}
+.calc-btn.clear:hover {
+    -fx-background-color: #5d6286;
+}
+.calc-btn.clear:pressed {
+    -fx-background-color: #353850;
+}
+
+.log-title {
+    -fx-text-fill: #ffcb05;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.log-list {
+    -fx-background-color: #fffbe6;
+    -fx-background-radius: 16px;
+    -fx-border-color: #2a75bb;
+    -fx-border-width: 2px;
+    -fx-border-radius: 16px;
+    -fx-padding: 6px;
+}
+
+.log-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #1b1f3b;
+    -fx-font-size: 14px;
+    -fx-padding: 4px 6px;
+}
+
+.log-list .list-cell:filled:hover {
+    -fx-background-color: #fff3b0;
+    -fx-background-radius: 8px;
+}
+
+.log-list .placeholder .label {
+    -fx-text-fill: #7a7f9a;
+}

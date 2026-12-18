@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="MainApp (JavaFX)" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="calculator.CalcApp" />
+    <module name="calculator" />
+    <option name="VM_PARAMETERS" value="--module-path $USER_HOME$/.local/share/javafx-sdk-27.0.1.1/lib --add-modules javafx.controls --enable-native-access=javafx.graphics" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
