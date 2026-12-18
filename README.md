@@ -4,9 +4,7 @@ A simple calculator built with JavaFX, featuring a Pokédex-inspired color schem
 
 ## Preview
 
-<video src="screenrecording-2026-12-18_10-43-29.mp4" controls width="600"></video>
-
-If the video does not play above, [open it directly](screenrecording-2026-12-18_10-43-29.mp4).
+![Calculator preview](preview.gif)
 
 ## Manual
 
